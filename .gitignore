@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data Persistence Files
+*.aof
+
+# OS specific
+.DS_Store
+Thumbs.db
